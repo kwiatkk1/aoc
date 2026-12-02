@@ -1,0 +1,22 @@
+{
+  "test": {
+    "part1": 16,
+    "part2": 25
+  },
+  "test2": {
+    "part1": 11,
+    "part2": 31
+  },
+  "test3": {
+    "part1": 30,
+    "part2": 31
+  },
+  "test4": {
+    "part1": 35,
+    "part2": 35
+  },
+  "real": {
+    "part1": 3397,
+    "part2": 5515
+  }
+}
